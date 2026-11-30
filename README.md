@@ -17,7 +17,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou **Ddesenvolvedor full stack**, responsável por sistemas, integrações e infraestrutura em operações de **e-commerce e indústria têxtil**. Meu trabalho é conectar ERPs, lojas virtuais, marketplaces e CRMs, automatizar processos e transformar dados em decisões.
+Sou **Desenvolvedor full stack**, responsável por sistemas, integrações e infraestrutura em operações de **e-commerce e indústria têxtil**. Meu trabalho é conectar ERPs, lojas virtuais, marketplaces e CRMs, automatizar processos e transformar dados em decisões.
 
 - 🏗️ **Back-end & APIs** — arquiteturas em NestJS, multi-tenant, RBAC e integrações REST/GraphQL
 - 🔗 **Integrações** — ERP, Shopify, marketplaces, plataformas de frete e CRMs
